@@ -1,0 +1,12 @@
+
+varaible ?
+A varaible is something  which stores data . it is a type of a conatiner where the data is being stored
+python is dynamically typed:
+ unlike c or java
+ int a = 10
+
+ var_name = value
+
+ example :
+ a = 10
+ var_name,class,function names --->idenifiers

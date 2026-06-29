@@ -1,0 +1,53 @@
+Psudocode: simple english steps representing the program logic
+Importance:
+    to think logically
+    1.planning
+    2.logic building
+    3.understanding the algorithm
+
+    # structure of the pseudocodes
+    START
+    step-1
+    step-2
+    step-3
+    step-4
+    END
+     
+     examples: addition of two numbers
+
+     START
+     input  the first number
+     input the secong number
+     add both numbers
+     Display the results
+     END
+
+     #WRITE A PSEUDOCODE FOR AVG OF TWO numbers
+
+     START
+     input the first number
+     input the second number
+     input the thrid number
+     find the average of given three numbers(sum of all numbers)
+     divide by total number
+     print the average/total
+     END
+
+     # write a pseudocode  for square of a number
+     START
+     input a number
+     multipy the number with the given number
+     display the  results
+     END
+     # WRITE A pseudocode for area of rectangle
+START 
+
+
+
+
+
+
+
+
+
+
